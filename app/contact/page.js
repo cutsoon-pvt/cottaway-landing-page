@@ -1,3 +1,4 @@
+import ContactForm from "@/components/ContactForm";
 import { buildPageMetadata, contactPoints } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
@@ -35,53 +36,7 @@ export default function ContactPage() {
 
       <section className="section">
         <div className="shell contact-layout">
-          <form className="contact-card" action="#">
-            <div className="section-heading compact">
-              <p className="eyebrow">Send a message</p>
-              <h2>Tell us what you need.</h2>
-              <p className="section-copy">
-                This can work as your first contact form until you connect it to
-                email or a backend service.
-              </p>
-            </div>
-
-            <div className="form-grid">
-              <label>
-                Name
-                <input name="name" type="text" placeholder="Jane Doe" />
-              </label>
-              <label>
-                Company
-                <input name="company" type="text" placeholder="Your company" />
-              </label>
-              <label>
-                Email
-                <input name="email" type="email" placeholder="jane@company.com" />
-              </label>
-              <label>
-                Service
-                <select name="service" defaultValue="Cloud Foundations">
-                  <option>Cloud Foundations</option>
-                  <option>Security by Design</option>
-                  <option>Data Systems</option>
-                  <option>Delivery Enablement</option>
-                </select>
-              </label>
-            </div>
-
-            <label>
-              Message
-              <textarea
-                name="message"
-                rows="6"
-                placeholder="Tell us a little about your goals, timeline, or current challenges."
-              />
-            </label>
-
-            <button className="button" type="submit">
-              Send Inquiry
-            </button>
-          </form>
+          <ContactForm />
 
           <aside className="contact-sidebar">
             {contactPoints.map((item) => (
